@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.hypothesis/
+.mypy_cache/
+.ruff_cache/
+
+# Environment & secrets
+.env
+*.local
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Generated artifacts & large runtime outputs (keep directory stubs)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/cases/*
+!data/cases/.gitkeep
+data/snapshots/*
+!data/snapshots/.gitkeep
+models/checkpoints/*
+!models/checkpoints/.gitkeep
+reports/generated/*
+!reports/generated/.gitkeep
+reports/evaluation/*
+!reports/evaluation/.gitkeep
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Additional secrets
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Python coverage
+.coverage
+htmlcov/

@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pvfic"
+version = "0.1.0"
+description = "Provenance-Verified Fraud Investigation Copilot"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115.0,<1.0.0",
+    "uvicorn[standard]>=0.30.0",
+    "pydantic>=2.9.0,<3.0.0",
+    "pydantic-settings>=2.5.0",
+    "pandas>=2.2.0",
+    "numpy>=1.26.0,<3.0.0",
+    "duckdb>=1.1.0",
+    "pyarrow>=17.0.0",
+    "networkx>=3.2.0",
+    "scikit-learn>=1.5.0",
+    "torch>=2.3.0",
+    "torch-geometric>=2.5.0",
+    "langgraph>=0.2.0",
+    "langchain-core>=0.3.0",
+    "httpx>=0.27.0",
+    "matplotlib>=3.9.0",
+    "python-dotenv>=1.0.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "hypothesis>=6.112.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pvfic*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v --tb=short"
